@@ -1,0 +1,112 @@
+body{
+    background-color: #272B30;
+}
+
+/* start img */
+#start-img{
+    text-align: center;
+}
+/* start img */
+
+
+/* navbar */
+#navbar{
+    background-color: #3A497B;
+    border-radius: 25px;
+    padding-block: 5px;
+    padding-inline: 10px;
+}
+.navbar-brand img{
+    width: 45px;
+    margin-right: 5px
+}
+.navbar-brand {
+    color: white;
+    font-size: 24px;
+    font-weight: 500;
+}
+.nav-item a{
+    color: white;
+}
+.nav-item a:hover{
+    color: #238CCC;
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show{
+    color: #238CCC;
+}
+/* navbar */
+
+
+/* content */
+#content{
+    margin-block: 100px;
+}
+.cardHeader .badge-class{
+    background-color: #3A497B;
+    transition: background-color 1s;
+}
+.card{
+    border-radius: 7px;
+    padding: 12px 12px 0px 12px;
+    background-color: #272B30;
+    color: white;
+    transition: transform 1s;
+    max-height: 500px;
+}
+.card img{
+    opacity: 0.5;
+    transition: opacity 1s;
+}
+.card>p{
+    color: #818e9d;
+    font-size: 12px;
+}
+.cardHeader{
+    margin-top: 15px;
+}
+.card-footer span{
+    background-color: #2d3238;
+    margin-top: 10px;
+}
+.card:hover img{
+    opacity: 1;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+.card:hover .badge-class{
+    background-color: #009dff;
+}
+/* content */
+
+/* pop-up */
+#popUp{
+    padding: 20px 50px;
+}
+.pop-up-header img{
+    width: 20px;
+}
+.pop-up-header h1{
+    color: white;
+    font-size: 40px;
+}
+.pop-up-header{
+    margin-bottom: 80px;
+}
+.pop-up-text{
+    color: white;
+    padding-inline: 50px;
+}
+.pop-up-text .badge-class{
+    background-color: #238CCC;
+    color: black;
+}
+.pop-up-text button{
+    background-color: transparent;
+    border: rgb(255, 221, 0) 2px solid;
+    border-radius: 5px;
+    padding-block: 5px;
+    padding-inline: 10px;
+    color: white;
+}
+/* pop-up */
